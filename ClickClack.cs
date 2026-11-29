@@ -44,11 +44,11 @@ namespace MidiGenerator
 
         #region Properties
         /// <summary>Assigned channel. Must be set before using.</summary>
-        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Visible)]
         public int MidiChannel { get; set; } = 0;
 
         /// <summary>Cosmetics.</summary>
-        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Visible)]
         public Color DrawColor { get; set; } = Color.Red;
         #endregion
 
