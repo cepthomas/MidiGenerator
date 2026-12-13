@@ -109,7 +109,6 @@ namespace MidiGenerator
             ///// Finish up. /////
             Location = _settings.FormGeometry.Location;
             Size = _settings.FormGeometry.Size;
-
         }
 
         /// <summary>
@@ -118,7 +117,7 @@ namespace MidiGenerator
         /// <param name="e"></param>
         protected override void OnLoad(EventArgs e)
         {
-            MM.UpdateState();
+            MM.UpdateSoloMute();
 
             base.OnLoad(e);
         }
