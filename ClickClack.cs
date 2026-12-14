@@ -82,11 +82,11 @@ namespace MidiGenerator
         {
             if (disposing)
             {
-                components.Dispose();
+                _bmp?.Dispose();
+                _pen.Dispose();
+                components?.Dispose();
+                components = null;
             }
-
-            _bmp?.Dispose();
-            _pen.Dispose();
 
             base.Dispose(disposing);
         }

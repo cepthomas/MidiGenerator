@@ -165,6 +165,16 @@ namespace MidiGenerator
         }
 
         /// <summary>
+        /// Clean up.
+        /// </summary>
+        /// <param name="e"></param>
+        protected override void OnFormClosing(FormClosingEventArgs e)
+        {
+            SaveSettings();
+            base.OnFormClosing(e);
+        }
+
+        /// <summary>
         /// Clean up any resources being used.
         /// </summary>
         /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
@@ -173,23 +183,15 @@ namespace MidiGenerator
             // Wait a bit in case there are some lingering events.
             System.Threading.Thread.Sleep(100);
 
-            if (disposing && (components is not null))
+            if (disposing)
             {
+                // Dispose our stuff.
                 MM.Dispose();
-                components.Dispose();
+                components?.Dispose();
+                components = null;
             }
 
             base.Dispose(disposing);
-        }
-
-        /// <summary>
-        /// Clean up.
-        /// </summary>
-        /// <param name="e"></param>
-        protected override void OnFormClosing(FormClosingEventArgs e)
-        {
-            SaveSettings();
-            base.OnFormClosing(e);
         }
         #endregion
 
