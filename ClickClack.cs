@@ -85,7 +85,6 @@ namespace MidiGenerator
                 _bmp?.Dispose();
                 _pen.Dispose();
                 components?.Dispose();
-                components = null;
             }
 
             base.Dispose(disposing);
